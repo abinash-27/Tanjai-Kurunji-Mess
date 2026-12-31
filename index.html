@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="google-site-verification" content="YuDS7vmJfyoqMQ0RySs7FtELNzOwC8X0SBHwmu9ywpY" />
+  <title>RR Catering | Thanjavur</title>
+  <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background: #fffaf0;
+    color: #38291d;
+}
+
+header {
+    background: #572b18;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 29px;
+    font-weight: bold;
+    color: #ffd47a;
+}
+
+.logo span {
+    color: white;
+    font-size: 17px;
+    display: block;
+    letter-spacing: 4px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 15px;
+}
+
+nav a:hover { color: #ffd47a; }
+
+.hero {
+    min-height: 530px;
+    background:
+    linear-gradient(90deg,rgba(35,20,8,.88),rgba(35,20,8,.25)),
+    url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1500")
+    center/cover;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content { max-width: 650px; }
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span { color: #ffd47a; }
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #b66a24;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.btn:hover { background: #874718; }
+
+section { padding: 65px 7%; }
+
+.heading {
+    text-align: center;
+    font-size: 34px;
+    color: #783c1d;
+    margin-bottom: 15px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #786858;
+    line-height: 1.7;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.service {
+    background: white;
+    padding: 28px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #00000012;
+}
+
+.service .emoji { font-size: 42px; }
+
+.service h3 {
+    color: #783c1d;
+    margin: 15px 0;
+}
+
+.menu-section { background: #fff4df; }
+
+.menu-category { margin-top: 45px; }
+
+.menu-category h3 {
+    color: #783c1d;
+    font-size: 25px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #d8a65e;
+    padding-bottom: 10px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000012;
+}
+
+.food-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.food-info { padding: 20px; }
+
+.food-info h4 {
+    color: #783c1d;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.food-info p {
+    color: #76685a;
+    line-height: 1.6;
+}
+
+.menu-list {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    line-height: 2.2;
+    box-shadow: 0 4px 15px #0000000d;
+}
+
+.menu-list ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 5px 20px;
+}
+
+.menu-list li::before {
+    content: "✦ ";
+    color: #b66a24;
+}
+
+.about {
+    text-align: center;
+    background: #f4e5cc;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 2;
+    color: #67513e;
+    font-size: 17px;
+}
+
+.contact {
+    background: #572b18;
+    color: white;
+    text-align: center;
+    line-height: 2.2;
+}
+
+.contact .heading { color: #ffd47a; }
+
+.contact p { color: #f4dfc6; }
+
+footer {
+    background: #30190f;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    line-height: 1.8;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #25d366;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 40px;
+    font-weight: bold;
+    box-shadow: 0 3px 12px #0005;
+    z-index: 10;
+}
+
+@media(max-width:768px) {
+    header { flex-direction: column; }
+    nav { text-align: center; }
+    nav a { margin: 6px; font-size: 13px; }
+    .hero h1 { font-size: 38px; }
+    .services,.menu-grid { grid-template-columns: repeat(2,1fr); }
+    .menu-list ul { grid-template-columns: repeat(2,1fr); }
+}
+
+@media(max-width:500px) {
+    .services,.menu-grid,.menu-list ul {
+        grid-template-columns: 1fr;
+    }
+    .hero { min-height: 450px; }
+    .hero h1 { font-size: 34px; }
+    .heading { font-size: 27px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        RR CATERING
+        <span>TRADITIONAL SOUTH INDIAN TASTE</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>
+            Traditional Taste,
+            <span>Perfect Feast!</span>
+        </h1>
+
+        <p>
+            Welcome to RR Catering. Experience the authentic
+            taste of South Indian food, prepared with fresh
+            ingredients, traditional recipes and love.
+            We make every occasion special with delicious food.
+        </p>
+
+        <a href="#menu" class="btn">Explore Our Menu</a>
+
+        <a href="https://wa.me/919791481071"
+           class="btn">Contact Us</a>
+    </div>
+</section>
+
+<section id="services">
+    <h2 class="heading">Our Catering Services</h2>
+    <p class="intro">
+        Delicious food and quality service for every special occasion.
+    </p>
+
+    <div class="services">
+        <div class="service">
+            <div class="emoji">💍</div>
+            <h3>Wedding Catering</h3>
+            <p>Traditional wedding meals and grand celebrations.</p>
+        </div>
+
+        <div class="service">
+            <div class="emoji">🎉</div>
+            <h3>Birthday Parties</h3>
+            <p>Special food arrangements for birthday celebrations.</p>
+        </div>
+
+        <div class="service">
+            <div class="emoji">🏢</div>
+            <h3>Corporate Events</h3>
+            <p>Food arrangements for meetings and office functions.</p>
+        </div>
+
+        <div class="service">
+            <div class="emoji">🏠</div>
+            <h3>Family Functions</h3>
+            <p>Delicious food for family gatherings and ceremonies.</p>
+        </div>
+
+        <div class="service">
+            <div class="emoji">🍛</div>
+            <h3>Traditional Meals</h3>
+            <p>Authentic South Indian meals served with care.</p>
+        </div>
+
+        <div class="service">
+            <div class="emoji">🎊</div>
+            <h3>All Special Events</h3>
+            <p>Customized catering arrangements for all occasions.</p>
+        </div>
+    </div>
+</section>
+
+<section class="menu-section" id="menu">
+    <h2 class="heading">Our South Indian Menu</h2>
+    <p class="intro">
+        A wide variety of traditional South Indian dishes
+        for every taste and occasion.
+    </p>
+
+    <div class="menu-category">
+        <h3>🍽️ Breakfast Menu</h3>
+        <div class="menu-grid">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600" alt="Idli and sambar">
+                <div class="food-info">
+                    <h4>Idli & Sambar</h4>
+                    <p>Soft steamed idlis with traditional sambar and chutneys.</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=600" alt="Dosa">
+                <div class="food-info">
+                    <h4>Dosa Varieties</h4>
+                    <p>Plain dosa, masala dosa, ghee dosa and onion dosa.</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600" alt="Pongal">
+                <div class="food-info">
+                    <h4>Pongal & Vadai</h4>
+                    <p>Ven pongal, medu vadai and traditional chutneys.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-category">
+        <h3>🍛 Traditional Lunch Menu</h3>
+        <div class="menu-grid">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600" alt="South Indian meals">
+                <div class="food-info">
+                    <h4>South Indian Meals</h4>
+                    <p>Rice, sambar, rasam, kootu, poriyal, appalam and curd.</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600" alt="Biryani">
+                <div class="food-info">
+                    <h4>Biryani Varieties</h4>
+                    <p>Chicken biryani, mutton biryani, veg biryani and more.</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600" alt="South Indian curry">
+                <div class="food-info">
+                    <h4>Special Rice Varieties</h4>
+                    <p>Lemon rice, tomato rice, tamarind rice and coconut rice.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-category">
+        <h3>🌙 Dinner Menu</h3>
+        <div class="menu-grid">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1600628422019-4c8c6b8d9b9e?w=600" alt="Parotta">
+                <div class="food-info">
+                    <h4>Parotta Varieties</h4>
+                    <p>Plain parotta, kothu parotta and salna.</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?w=600" alt="Idiyappam">
+                <div class="food-info">
+                    <h4>Idiyappam & Appam</h4>
+                    <p>Soft idiyappam and appam served with delicious curries.</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600" alt="Chapati">
+                <div class="food-info">
+                    <h4>Chapati & Poori</h4>
+                    <p>Chapati, poori, kurma and traditional side dishes.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-category">
+        <h3>🍬 Sweets & Snacks</h3>
+        <div class="menu-list">
+            <ul>
+                <li>Payasam</li>
+                <li>Kesari</li>
+                <li>Gulab Jamun</li>
+                <li>Mysore Pak</li>
+                <li>Laddu</li>
+                <li>Jangiri</li>
+                <li>Badusha</li>
+                <li>Adhirasam</li>
+                <li>Murukku</li>
+                <li>Mixture</li>
+                <li>Bajji</li>
+                <li>Pakoda</li>
+                <li>Medu Vadai</li>
+                <li>Masala Vadai</li>
+                <li>Sundal</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="menu-category">
+        <h3>🌴 Regional South Indian Specialities</h3>
+        <div class="menu-list">
+            <ul>
+                <li>Chettinad Chicken</li>
+                <li>Madurai Kari Dosa</li>
+                <li>Thanjavur Special Meals</li>
+                <li>Kerala Appam</li>
+                <li>Kerala Avial</li>
+                <li>Andhra Pappu</li>
+                <li>Andhra Pulihora</li>
+                <li>Karnataka Bisi Bele Bath</li>
+                <li>Ragi Mudde</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="heading">About RR Catering</h2>
+
+    <p>
+        RR Catering is dedicated to bringing authentic South Indian
+        flavours to your special occasions. From traditional
+        Tamil Nadu meals to popular Kerala, Andhra and Karnataka
+        specialities, we offer a wide range of delicious food.
+        We focus on quality ingredients, traditional preparation
+        and satisfying food experiences. Whether it is a wedding,
+        birthday, family function or corporate event, let RR Catering
+        make your celebration memorable.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="heading">Contact RR Catering</h2>
+
+    <p><strong>RR CATERING</strong></p>
+    <p>📍 Near New Bus Stand, Thanjavur, Tamil Nadu</p>
+    <p>📞 9791481071</p>
+
+    <a href="tel:9791481071" class="btn">
+        Call Now
+    </a>
+
+    <a href="https://wa.me/919791481071"
+       class="btn">
+        WhatsApp Us
+    </a>
+
+    <a href="https://www.google.com/maps/search/?api=1&query=New+Bus+Stand+Thanjavur"
+       target="_blank" class="btn">
+        Find Our Location
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 RR Catering. All Rights Reserved.</p>
+    <p>Traditional South Indian Food | Quality | Taste | Service</p>
+    <p>Near New Bus Stand, Thanjavur</p>
+</footer>
+
+</body>
+</html>
